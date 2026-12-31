@@ -1,0 +1,38 @@
+[
+  {
+    "remote": "github",
+    "repository": "octasoul/neoteric_kernel_xiaomi_sm6250",
+    "target_path": "kernel/xiaomi/sm6250",
+    "revision": "cnb"
+  },
+  {
+    "remote": "github",
+    "repository": "octasoul/neoteric_vendor_xiaomi_miatoll",
+    "target_path": "vendor/xiaomi/miatoll",
+    "revision": "cnb"
+  },
+  {
+    "remote": "neoteric",
+    "repository": "android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "revision": "cnb"
+  },
+  {
+    "remote": "neoteric",
+    "repository": "android_hardware_qcom_audio",
+    "target_path": "hardware/qcom-caf/sm8150/audio",
+    "revision": "cnb-8150"
+  },
+  {
+    "remote": "neoteric",
+    "repository": "android_hardware_qcom_display",
+    "target_path": "hardware/qcom-caf/sm8150/display",
+    "revision": "cnb-8150"
+  },
+  {
+    "remote": "neoteric",
+    "repository": "android_hardware_qcom_media",
+    "target_path": "hardware/qcom-caf/sm8150/media",
+    "revision": "cnb-8150"
+  }
+]
