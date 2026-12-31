@@ -41,10 +41,6 @@
  bool supportsTorchStrengthControlExt() {
      return true;
  }
-
- bool supportsSetTorchModeExt() {
-    return false;
-}
  
  int32_t getTorchDefaultStrengthLevelExt() {
      return 80;
@@ -72,7 +68,7 @@
          set(TOGGLE_SWITCH, 255);
  }
 
- void setTorchModeExt(bool enabled) {
-    int32_t strength = getTorchDefaultStrengthLevelExt();
-    setTorchStrengthLevelExt(enabled ? strength : 0, enabled);
-}
+ std::string remapCameraIdExt(const std::string& cameraId,
+                              const std::string& /*clientPackageName*/) {
+     return cameraId;
+ }
