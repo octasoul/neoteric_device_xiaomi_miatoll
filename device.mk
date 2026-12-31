@@ -317,9 +317,9 @@ PRODUCT_PACKAGES += \
     libavservices_minijail \
     libavservices_minijail.vendor \
     libcodec2.vendor \
-    libcodec2_hal_common.so.vendor \
+    libcodec2_hal_common.vendor \
     libcodec2_hidl@1.0.vendor \
-    libcodec2_hidl_plugin.so.vendor \
+    libcodec2_hidl_plugin.vendor \
     libcodec2_vndk.vendor
 
 PRODUCT_COPY_FILES += \
