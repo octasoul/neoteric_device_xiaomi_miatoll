@@ -62,6 +62,7 @@ BOARD_KERNEL_CMDLINE += \
     androidboot.console=ttyMSM0 \
     androidboot.hardware=qcom \
     androidboot.init_fatal_reboot_target=recovery \
+    androidboot.memcg=1 \
     androidboot.usbcontroller=a600000.dwc3 \
     console=ttyMSM0,115200n8 \
     earlycon=msm_geni_serial,0xa88000 \
@@ -78,7 +79,7 @@ BOARD_MKBOOTIMG_ARGS := --header_version $(BOARD_BOOT_HEADER_VERSION)
 
 TARGET_KERNEL_CONFIG := vendor/xiaomi/miatoll_defconfig
 TARGET_KERNEL_NO_GCC := true
-TARGET_KERNEL_SOURCE := kernel/xiaomi/miatoll
+TARGET_KERNEL_SOURCE := kernel/xiaomi/sm6250
 
 # OTA
 TARGET_OTA_ASSERT_DEVICE := curtana,excalibur,gram,joyeuse
